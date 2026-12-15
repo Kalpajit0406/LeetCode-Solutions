@@ -110,6 +110,7 @@ This repository utilizes an automated workflow. Whenever a solution is marked as
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [0748-shortest-completing-word](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0748-shortest-completing-word/) | Easy |
 | [0749-contain-virus](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0749-contain-virus/) | Hard |
+| [1260-shift-2d-grid](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/1260-shift-2d-grid/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
@@ -334,6 +335,7 @@ This repository utilizes an automated workflow. Whenever a solution is marked as
 | [0174-dungeon-game](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0174-dungeon-game/) | Hard |
 | [0200-number-of-islands](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0749-contain-virus](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0749-contain-virus/) | Hard |
+| [1260-shift-2d-grid](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/1260-shift-2d-grid/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Simulation
 | Problem Name | Difficulty |
@@ -342,6 +344,7 @@ This repository utilizes an automated workflow. Whenever a solution is marked as
 | [0054-spiral-matrix](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0054-spiral-matrix/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0749-contain-virus](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0749-contain-virus/) | Hard |
+| [1260-shift-2d-grid](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/1260-shift-2d-grid/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
