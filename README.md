@@ -155,6 +155,7 @@ This repository utilizes an automated workflow. Whenever a solution is marked as
 | [0748-shortest-completing-word](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/0748-shortest-completing-word/) | Easy |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
+| [3499-maximize-active-section-with-trade-i](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/3499-maximize-active-section-with-trade-i/) | Medium |
 | [3713-longest-balanced-substring-i](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/3713-longest-balanced-substring-i/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -555,6 +556,7 @@ This repository utilizes an automated workflow. Whenever a solution is marked as
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3499-maximize-active-section-with-trade-i](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/3499-maximize-active-section-with-trade-i/) | Medium |
 | [3713-longest-balanced-substring-i](https://github.com/Kalpajit0406/LeetCode-Solutions/tree/main/3713-longest-balanced-substring-i/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
